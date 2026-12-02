@@ -100,7 +100,6 @@ weatherly/
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
-├── .env.example
 ├── index.html
 ├── package.json
 ├── vite.config.js
